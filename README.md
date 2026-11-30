@@ -12,12 +12,11 @@
 | 개발 기간   | 2026.11.03 ~ 2026.11.20                                                                                                  |
 | 인원        | 5명 (기능 모듈별 풀스택 분담)                                                                                            |
 | 구성        | React SPA + Spring Boot REST API + Oracle                                                                                |
-| 시연 영상   | 준비 중                                                                                                                  |
+| 시연 영상   | [시연 영상](https://youtu.be/k_Mc6uMeG-g)                                                                                |
 | 발표 자료   | [LearningWorks 발표 자료 (PDF)](docs/presentation.pdf)                                                                   |
 | 기획 · 회의 | [노션](https://app.notion.com/p/KTDS_28-_B-_-4080dac9e05080419184cd837ec1d1cc)                                           |
 | 일정 (WBS)  | [WBS 스프레드시트](https://docs.google.com/spreadsheets/d/14JrGELtn-kDYYioyLYBzSErJmUoTyyayNTT2if1yey0/edit?usp=sharing) |
 
-<!-- 시연 영상이 올라가면 위 표의 "준비 중"을 [시연 영상](주소)로 바꾼다 -->
 
 ## 목차
 
